@@ -1,3 +1,6 @@
+
+// C++20
+
 #include <iostream>
 #include <coroutine>
 
@@ -57,8 +60,7 @@ EXECUTION::
 		
 		\ f()
 			\ Task::promise_type::return_value(int)
-			\ Task::promise_type::return_value(int)
-			/
+			/ Task::promise_type::return_value(int)
 		/ f()
 		
 		\ Task::promise_type::final_suspend()
